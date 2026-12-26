@@ -1,0 +1,14 @@
+{
+  "folds": "StratifiedKFold(5,shuffle=True,random_state=42)",
+  "best_optuna": {
+    "view": "raw_fe",
+    "learning_rate": 0.018816261584080427,
+    "num_leaves": 22,
+    "min_child_samples": 550,
+    "colsample_bytree": 0.6664509917200077,
+    "subsample": 0.8818827995238937,
+    "reg_alpha": 0.0004491483042295446,
+    "reg_lambda": 2.708603720457247
+  },
+  "best_value": 0.9643010814743074
+}

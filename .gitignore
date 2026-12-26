@@ -1,0 +1,15 @@
+data/
+artifacts/
+outputs/
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+*.npy
+*.parquet
+*.csv
+*.db
+*.log
+*.zip
+.env
+kaggle.json
+catboost_info/
